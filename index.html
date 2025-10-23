@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>탄소중립 실천편 메인</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <section class="hero">
+    <!-- 배경색 -->
+    <div class="bg"></div>
+
+    <!-- 손바닥 -->
+    <img src="img/zerolife6_1_1.jpg" alt="" class="hand hand--left">
+    <img src="img/zerolife6_1_2.jpg" alt="" class="hand hand--right">
+
+    <!-- 타이틀 그룹 -->
+    <div class="titles">
+      <img src="img/main_title_1.png" alt="지금 탄소중립 실천하면?" class="title title--1">
+      <img src="img/main_title_2.png" alt="행복한 혜택이 와르르!" class="title title--2">
+      <img src="img/main_title_3.png" alt="탄소중립포인트 녹색생활 실천 알아보기" class="title title--3">
+      <img src="img/zerolife6_1.png" alt="Benefit" class="title title--4">
+    </div>
+
+    <!-- Scroll -->
+    <div class="scroll">
+      <span>SCROLL</span>
+      <img src="img/dw_arr.png" alt="scroll down" class="scroll__arrow">
+    </div>
+  </section>
+	
+	
+	<section class="feature-banner">
+  <div class="feature-banner__inner">
+    <img src="img/zerolife7_1.png" class="feature-banner__text-img">
+  </div>
+</section>
+<section class="image-trio" aria-label="참여대상 · 참여방법 · 참여혜택 이미지">
+  <div class="image-trio__inner">
+    <img src="img/zerolife6_2_1.png" alt="참여대상 이미지" class="image-trio__item">
+    <img src="img/zerolife6_2_2.png" alt="참여방법 이미지" class="image-trio__item">
+    <img src="img/zerolife6_2_3.png" alt="참여혜택 이미지" class="image-trio__item">
+  </div>
+  <div class="image-trio__footer">
+    <img src="img/zerolife6_2_4.png" alt="출처 | 탄소중립포인트 녹색생활 실천" class="image-trio__source" width="280" height="45">
+  </div>
+</section>
+
+	
+	<section class="benefit-overview" aria-label="탄소중립 생활 실천하면 어떤 혜택이 있을까?">
+  <div class="benefit-overview__inner">
+
+
+    <!-- 제목 + 손바닥 아이콘 -->
+    <div class="benefit-overview__head">
+      <img src="img/zerolife6_3_h.png" alt="" class="hand-icon" width="226" height="169">
+      <img src="img/how_title.png" alt="탄소중립 생활 실천하면 어떤 혜택이 있을까?" class="how_title" width="742" height="96">
+    </div>
+
+    <!-- 카드 그리드 -->
+    <div class="benefit-overview__cards">
+  <div class="row-top">
+    <img src="img/zerolife6_3_1.png" alt="" class="card">
+    <img src="img/zerolife6_3_2.png" alt="" class="card">
+    <img src="img/zerolife6_3_3.png" alt="" class="card">
+    <img src="img/zerolife6_3_4.png" alt="" class="card">
+    <img src="img/zerolife6_3_5.png" alt="" class="card">
+  </div>
+  <div class="row-bottom">
+    <img src="img/zerolife6_3_6.png" alt="" class="card">
+    <img src="img/zerolife6_3_7.png" alt="" class="card">
+    <img src="img/zerolife6_3_8.png" alt="" class="card">
+    <img src="img/zerolife6_3_9.png" alt="" class="card">
+    <img src="img/zerolife6_3_10.png" alt="" class="card">
+    <img src="img/zerolife6_3_11.png" alt="" class="card">
+  </div>
+</div>
+
+  </div>
+</section>
+	<section class="daily-activity" aria-label="오늘 내가 실천한 탄소중립 활동은">
+		
+    <img src="img/zerolife6_4_bg.png" alt="" class="daily-activity__handbg" width="485" height="660">
+  <div class="daily-activity__inner">
+    <img src="img/zerolife6_4.png" alt="" class="daily-activity__ribbon" width="99" height="131">
+
+    <h2 class="daily-activity__title">
+      <img src="img/zerolife6_title.png" alt="오늘 내가 실천한 탄소중립 실천 활동은?" width="542" height="142">
+    </h2>
+
+    <div id="activity-list" class="daily-activity__form-list">
+      <div class="activity-row">
+		  			<span>나는</span>
+        <select name="activity[]">
+
+          <option value="">– 활동을 선택하세요 –</option>
+          <option value="reuse">다회용기 이용</option>
+          <option value="public_transport">대중교통 이용</option>
+          <option value="tree_planting">나무심기</option>
+        </select>
+        <span>을(를)</span>
+        <input type="number" name="count[]" placeholder="횟수" min="1">
+        <span>회 실천했습니다.</span>
+      </div>
+    </div>
+
+    <button type="button" id="addActivityBtn" class="daily-activity__addbtn">＋</button>
+
+    <img src="img/zerolife6_button.png" alt="나의 탄소중립 포인트는?" class="daily-activity__button" width="379" height="85">
+
+  </div>
+</section>
+	
+	<section class="final-section" aria-label="더 알아보고 싶다면">
+  <div class="final-section__inner">
+    <img src="img/zerolife6_5_title.png" alt="“탄소중립 생활 실천을 통해 슬기로운 친환경 소비하고, 지구환경도 지켜보아요”" class="final-section__title" width="514" height="285">
+
+    <img src="img/zerolife6_5_button.png" alt="탄소중립포인트 녹색생활 실천 누리집 바로가기" class="final-section__btn" width="480" height="113">
+  </div>
+</section>
+
+
+
+
+	
+	
+</body>
+</html>
